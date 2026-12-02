@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T05:18:59+00:00",
+  "fetched_at": "2026-12-02T07:39:13+00:00",
   "book": {
     "title": "Onderweg",
     "author": "Evelyn Vancauwenberghe",
@@ -11,7 +11,7 @@
   "network": {
     "total_copies": 12,
     "available_copies": 2,
-    "processing_copies": 0,
+    "processing_copies": 1,
     "ordered_copies": 1,
     "branch_count": 12
   },
@@ -212,8 +212,8 @@
       },
       "total_copies": 1,
       "available_copies": 0,
-      "on_loan_copies": 0,
-      "reserved_copies": 1,
+      "on_loan_copies": 1,
+      "reserved_copies": 0,
       "processing_copies": 0,
       "ordered_copies": 0,
       "items": [
@@ -221,14 +221,14 @@
           "item_id": "33508208",
           "wiseid": "5074229",
           "available": false,
-          "state": "reserved",
-          "status_code": "hasreservation",
-          "status_label": "Gereserveerd",
+          "state": "loaned",
+          "status_code": "loanedout",
+          "status_label": "Uitgeleend",
           "count": 1,
           "shelfmark": "VANC",
           "location_in_branch": "1ste verdieping Waargebeurd [kast 25], alfabetisch op",
           "received_date": "2026-07-28",
-          "return_date": null
+          "return_date": "2027-01-05"
         }
       ]
     },
@@ -247,19 +247,19 @@
         "city": "GENT"
       },
       "total_copies": 1,
-      "available_copies": 1,
+      "available_copies": 0,
       "on_loan_copies": 0,
       "reserved_copies": 0,
-      "processing_copies": 0,
+      "processing_copies": 1,
       "ordered_copies": 0,
       "items": [
         {
           "item_id": "33508215",
           "wiseid": "5074229",
-          "available": true,
-          "state": "available",
-          "status_code": "none",
-          "status_label": "Aanwezig",
+          "available": false,
+          "state": "processing",
+          "status_code": "notavailable",
+          "status_label": "Op transport",
           "count": 1,
           "shelfmark": "VANC",
           "location_in_branch": "Waargebeurd, alfabetisch op",
@@ -391,8 +391,8 @@
         "city": "BRUGGE"
       },
       "total_copies": 1,
-      "available_copies": 0,
-      "on_loan_copies": 1,
+      "available_copies": 1,
+      "on_loan_copies": 0,
       "reserved_copies": 0,
       "processing_copies": 0,
       "ordered_copies": 0,
@@ -400,15 +400,15 @@
         {
           "item_id": "33999037",
           "wiseid": "5074229",
-          "available": false,
-          "state": "loaned",
-          "status_code": "loanedout",
-          "status_label": "Uitgeleend",
+          "available": true,
+          "state": "available",
+          "status_code": "none",
+          "status_label": "Aanwezig",
           "count": 1,
           "shelfmark": "VANC",
           "location_in_branch": "WAAR GEBEURD (verhalend)",
           "received_date": "2026-10-20",
-          "return_date": "2026-12-01"
+          "return_date": null
         }
       ]
     },

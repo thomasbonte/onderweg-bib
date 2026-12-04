@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T16:58:18+00:00",
+  "fetched_at": "2026-12-04T22:14:53+00:00",
   "book": {
     "title": "Onderweg",
     "author": "Evelyn Vancauwenberghe",
@@ -83,7 +83,7 @@
           "count": 1,
           "shelfmark": "VANC",
           "location_in_branch": "Volwassenen fictie",
-          "received_date": null,
+          "received_date": "2026-12-04",
           "return_date": null
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T11:46:23+00:00",
+  "fetched_at": "2026-12-16T07:14:08+00:00",
   "book": {
     "title": "Onderweg",
     "author": "Evelyn Vancauwenberghe",
@@ -313,7 +313,7 @@
       "longitude": 3.991724,
       "url": "https://lokeren.bibliotheek.be/location/root/bibnet/Oost-Vlaanderen/Lokeren/Hoofdbibliotheek",
       "address": {
-        "street": "Kerkplein",
+        "street": "kerkplein",
         "number": "3",
         "postcode": "9160",
         "city": "LOKEREN"

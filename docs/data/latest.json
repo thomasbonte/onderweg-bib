@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T22:26:13+00:00",
+  "fetched_at": "2026-12-17T09:26:00+00:00",
   "book": {
     "title": "Onderweg",
     "author": "Evelyn Vancauwenberghe",
@@ -9,11 +9,11 @@
     "detail_page": "https://www.bibliotheek.be/catalogus?itemid=|library/marc/vlacc|10579988"
   },
   "network": {
-    "total_copies": 13,
+    "total_copies": 15,
     "available_copies": 1,
-    "processing_copies": 0,
+    "processing_copies": 1,
     "ordered_copies": 0,
-    "branch_count": 13
+    "branch_count": 15
   },
   "branches": [
     {
@@ -85,6 +85,42 @@
           "location_in_branch": "Volwassenen fictie",
           "received_date": "2026-12-07",
           "return_date": "2027-01-09"
+        }
+      ]
+    },
+    {
+      "city": "Ranst",
+      "branch_name": "Bibliotheek Emblem",
+      "branch_id": "/root/bibnet/Antwerpen/Ranst/Emblem",
+      "wise_branch_id": "7501",
+      "latitude": 51.163837,
+      "longitude": 4.606987,
+      "url": "https://ranst.bibliotheek.be/location/root/bibnet/Antwerpen/Ranst/Emblem",
+      "address": {
+        "street": "Dorpstraat",
+        "number": "14",
+        "postcode": "2520",
+        "city": "RANST"
+      },
+      "total_copies": 1,
+      "available_copies": 0,
+      "on_loan_copies": 0,
+      "reserved_copies": 0,
+      "processing_copies": 1,
+      "ordered_copies": 0,
+      "items": [
+        {
+          "item_id": "34280140",
+          "wiseid": "5074229",
+          "available": false,
+          "state": "processing",
+          "status_code": "intransit",
+          "status_label": "In verwerking",
+          "count": 1,
+          "shelfmark": "VANC",
+          "location_in_branch": "Volwassenen fictie",
+          "received_date": "2026-12-15",
+          "return_date": null
         }
       ]
     },
@@ -408,6 +444,42 @@
           "shelfmark": "VANC",
           "location_in_branch": "Nieuw fictie 2026",
           "received_date": "2026-10-01",
+          "return_date": null
+        }
+      ]
+    },
+    {
+      "city": "Begijnendijk",
+      "branch_name": "Bibliotheek Begijnendijk",
+      "branch_id": "/root/bibnet/Vlaams-Brabant/Begijnendijk",
+      "wise_branch_id": "6040",
+      "latitude": 51.019591,
+      "longitude": 4.782023,
+      "url": "https://begijnendijk.bibliotheek.be/",
+      "address": {
+        "street": "Dorpsstraat",
+        "number": "8 bus 1",
+        "postcode": "3130",
+        "city": "BEGIJNENDIJK"
+      },
+      "total_copies": 1,
+      "available_copies": 0,
+      "on_loan_copies": 0,
+      "reserved_copies": 1,
+      "processing_copies": 0,
+      "ordered_copies": 0,
+      "items": [
+        {
+          "item_id": "34286774",
+          "wiseid": "5074229",
+          "available": false,
+          "state": "reserved",
+          "status_code": "hasreservation",
+          "status_label": "Gereserveerd",
+          "count": 1,
+          "shelfmark": "VANC",
+          "location_in_branch": "Volwassenen fictie",
+          "received_date": "2026-12-16",
           "return_date": null
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T19:27:49+00:00",
+  "fetched_at": "2026-12-18T19:22:00+00:00",
   "book": {
     "title": "Onderweg",
     "author": "Evelyn Vancauwenberghe",
@@ -190,7 +190,7 @@
           "status_label": "Uitgeleend",
           "count": 1,
           "shelfmark": "VANC",
-          "location_in_branch": "Nieuwe romans",
+          "location_in_branch": "Aanwinsten",
           "received_date": "2026-11-06",
           "return_date": "2026-12-28"
         }

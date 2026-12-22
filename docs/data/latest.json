@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T22:18:45+00:00",
+  "fetched_at": "2026-12-22T20:37:41+00:00",
   "book": {
     "title": "Onderweg",
     "author": "Evelyn Vancauwenberghe",
@@ -10,8 +10,8 @@
   },
   "network": {
     "total_copies": 15,
-    "available_copies": 2,
-    "processing_copies": 1,
+    "available_copies": 3,
+    "processing_copies": 0,
     "ordered_copies": 0,
     "branch_count": 15
   },
@@ -103,23 +103,23 @@
         "city": "RANST"
       },
       "total_copies": 1,
-      "available_copies": 0,
+      "available_copies": 1,
       "on_loan_copies": 0,
       "reserved_copies": 0,
-      "processing_copies": 1,
+      "processing_copies": 0,
       "ordered_copies": 0,
       "items": [
         {
           "item_id": "34280140",
           "wiseid": "5074229",
-          "available": false,
-          "state": "processing",
-          "status_code": "intransit",
-          "status_label": "In verwerking",
+          "available": true,
+          "state": "available",
+          "status_code": "none",
+          "status_label": "Aanwezig",
           "count": 1,
           "shelfmark": "VANC",
           "location_in_branch": "Volwassenen fictie",
-          "received_date": "2026-12-15",
+          "received_date": "2026-12-22",
           "return_date": null
         }
       ]
